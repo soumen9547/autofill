@@ -1,7 +1,6 @@
 package com.example.smartautofill
 
 import android.app.Activity
-import android.app.AutofillManager
 import android.content.Intent
 import android.os.Bundle
 import android.provider.Settings
